@@ -10,6 +10,11 @@ const UserInfo = [
         name : "louis",
         email : "louis@gmail.com",
         location : "Lagos"
+    },
+    {
+        name : "Enakarhire",
+        email : "enakarhire@gmail.com",
+        location : "Delta"
     }
 ]
 
@@ -20,6 +25,7 @@ const UserInfo = [
                <ul key={Math.random()}>
                 <li>{user.name}</li>
                 <li>{user.email}</li>
+                <li>{user.location}</li>
 
                </ul> 
             ) )
