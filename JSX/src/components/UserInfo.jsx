@@ -21,11 +21,11 @@ const UserInfo = [
   return (
     <div>
         {
-            UserInfo.map(user =>(
+            UserInfo.map(({name, email, location}) =>(
                <ul key={Math.random()}>
-                <li>{user.name}</li>
-                <li>{user.email}</li>
-                <li>{user.location}</li>
+                <li>{name}</li>
+                <li>{email}</li>
+                <li>{location}</li>
 
                </ul> 
             ) )
